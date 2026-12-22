@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>紐西蘭幼教職缺</title>
+<meta name="description" content="每天中午更新的紐西蘭各區幼教職缺，標示新刊登。">
+<meta name="theme-color" content="#17494d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>紐西蘭幼教職缺</h1>
+    <p id="updated">載入中…</p>
+  </div>
+</header>
+<main class="wrap">
+  <p id="warning" class="warning" role="alert" hidden></p>
+  <section class="summary" aria-label="總覽">
+    <p class="fresh"><strong id="n-new">–</strong><span id="new-label">今日新增</span></p>
+    <p><strong id="n-open">–</strong><span>目前職缺</span></p>
+    <p><strong id="n-total">–</strong><span id="total-label">累計收錄</span></p>
+  </section>
+  <div class="layout">
+    <section class="regions" aria-labelledby="regions-h">
+      <h2 id="regions-h">各區職缺</h2>
+      <div id="regions"></div>
+    </section>
+    <section aria-labelledby="jobs-h">
+      <div class="filters" id="filters" role="group" aria-label="篩選">
+        <button type="button" data-filter="fresh">只看新刊登</button>
+        <button type="button" data-filter="certificated">持證教師</button>
+        <button type="button" data-filter="beginner">適合新手</button>
+        <button type="button" data-filter="full">全職</button>
+        <button type="button" data-filter="part">兼職</button>
+        <button type="button" data-filter="soon">7 天內截止</button>
+        <button type="button" data-filter="removed">已下架紀錄</button>
+      </div>
+      <div class="list-head">
+        <h2 id="jobs-h">全部地區</h2>
+        <p id="result" aria-live="polite"></p>
+        <button type="button" id="clear" hidden>清除篩選</button>
+      </div>
+      <ol id="jobs"></ol>
+    </section>
+  </div>
+</main>
+<footer class="wrap">
+  <p>資料來源：<a href="https://gazette.education.govt.nz/vacancies?sector=early-learning">Education Gazette</a>。本站與紐西蘭教育部無關，應徵資訊以原文為準。</p>
+  <p>其他平台：<a href="https://nz.seek.com/jobs-in-education-training/teaching-early-childhood">SEEK 幼教職缺</a>、<a href="https://www.trademe.co.nz/a/jobs/education/early-childhood">Trade Me 幼教職缺</a>（不含在本站統計內）</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3467 @@
+{
+ "meta": {
+  "started": "2026-12-23",
+  "lastAttempt": "2026-12-22T23:41:49.835Z",
+  "lastSuccess": "2026-12-22T23:41:49.835Z",
+  "latestDate": "2026-12-23",
+  "error": null
+ },
+ "history": [
+  {
+   "date": "2026-12-23",
+   "open": 202,
+   "added": 5,
+   "removed": 0
+  }
+ ],
+ "jobs": [
+  {
+   "id": "1HB2HE",
+   "title": "Kindergarten Kaiako",
+   "org": "Central Kids Kindergartens - Ōpōtiki",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-23",
+   "closes": "2027-01-22",
+   "closesText": "Fri 22 Jan, 4pm",
+   "firstSeen": "2026-12-23",
+   "removed": null
+  },
+  {
+   "id": "1HB2HA",
+   "title": "Qualified Kaiako/Teacher",
+   "org": "Busy C's Preschool Lyttelton",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-23",
+   "closes": "2027-01-29",
+   "closesText": "Fri 29 Jan, 4pm",
+   "firstSeen": "2026-12-23",
+   "removed": null
+  },
+  {
+   "id": "1HB2H6",
+   "title": "Nursery Kaiako - 30 hours",
+   "org": "Deb's Place Early Learning Centre",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-23",
+   "closes": "2027-01-31",
+   "closesText": "Sun 31 Jan, 4pm",
+   "firstSeen": "2026-12-23",
+   "removed": null
+  },
+  {
+   "id": "1HB2H3",
+   "title": "Kindergaten Kaiako - Putaruru",
+   "org": "Central Kids Kindergartens - Glenshea",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-23",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-23",
+   "removed": null
+  },
+  {
+   "id": "1HB2GS",
+   "title": "Qualified Teacher",
+   "org": "Sunbeams Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-23",
+   "closes": "2027-03-28",
+   "closesText": "Sun 28 Mar, 8pm",
+   "firstSeen": "2026-12-23",
+   "removed": null
+  },
+  {
+   "id": "1HB2Gz",
+   "title": "ECE Unregistered Teacher",
+   "org": "Busy Bees Taupo",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Unqualified teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-22",
+   "closes": "2027-01-22",
+   "closesText": "Fri 22 Jan, 4pm",
+   "firstSeen": "2026-12-22",
+   "removed": null
+  },
+  {
+   "id": "1HB2GY",
+   "title": "Kaiako Māraurau | Teacher",
+   "org": "Central Kids Kindergartens - Rewi Street",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.3 FTTE)",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-22",
+   "closes": "2027-01-05",
+   "closesText": "Tue 5 Jan, 5pm",
+   "firstSeen": "2026-12-22",
+   "removed": null
+  },
+  {
+   "id": "1HB2Gw",
+   "title": "Qualified Kaiako",
+   "org": "Campus Creche at Fraser",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-22",
+   "closes": "2027-01-23",
+   "closesText": "Sat 23 Jan, 5pm",
+   "firstSeen": "2026-12-22",
+   "removed": null
+  },
+  {
+   "id": "1HB2GV",
+   "title": "Teacher",
+   "org": "Ngaio Kindergarten",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.6 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-22",
+   "closes": "2027-01-19",
+   "closesText": "Tue 19 Jan, 11pm",
+   "firstSeen": "2026-12-22",
+   "removed": null
+  },
+  {
+   "id": "1HB2GM",
+   "title": "Registered ECE or Primary Teacher or Unqualified Teacher",
+   "org": "Christchurch Rudolf Steiner Kindergarten",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Unqualified teacher",
+   "hours": "Part-time (0.4 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-22",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-22",
+   "removed": null
+  },
+  {
+   "id": "1HB2GK",
+   "title": "Registered ECE or Primary Teacher",
+   "org": "Christchurch Rudolf Steiner Kindergarten",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-22",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-22",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ge",
+   "title": "ECE Centre Manager",
+   "org": "Waiapu Kids - St. Matthews Early Childhood Centre",
+   "regions": [
+    "Hawke's Bay"
+   ],
+   "role": "Centre manager",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-22",
+   "closes": "2027-01-15",
+   "closesText": "Fri 15 Jan, 3pm",
+   "firstSeen": "2026-12-22",
+   "removed": null
+  },
+  {
+   "id": "1HB1vW",
+   "title": "Qualified Teacher",
+   "org": "The Grange Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-22",
+   "closes": "2027-01-30",
+   "closesText": "Sat 30 Jan, 4pm",
+   "firstSeen": "2026-12-22",
+   "removed": null
+  },
+  {
+   "id": "1HB2G2",
+   "title": "Qualified and Registered ECE Teacher",
+   "org": "Cashmere Early Learning Centre",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-21",
+   "closes": "2027-02-01",
+   "closesText": "Mon 1 Feb, 5pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2FZ",
+   "title": "Experienced Kaiako",
+   "org": "Pīwakawaka Early Learning Centre",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-21",
+   "closes": "2027-02-05",
+   "closesText": "Fri 5 Feb, 4pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2FV",
+   "title": "Preschool Teacher - Mount Wellington",
+   "org": "Kindercare Learning Centres - Mount Wellington (20204)",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-21",
+   "closes": "2027-01-31",
+   "closesText": "Sun 31 Jan, 5pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2Fp",
+   "title": "Qualified Teacher",
+   "org": "River Kids Early Learning Centre",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-21",
+   "closes": "2027-01-28",
+   "closesText": "Thu 28 Jan, 4pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2Fm",
+   "title": "Qualified Kaiako",
+   "org": "Inglewood Community Childcare Centre Inc",
+   "regions": [
+    "Taranaki"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-21",
+   "closes": "2027-01-29",
+   "closesText": "Fri 29 Jan, 4pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2Fj",
+   "title": "Qualified Kaiako",
+   "org": "Inglewood Community Childcare Centre Inc",
+   "regions": [
+    "Taranaki"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-21",
+   "closes": "2027-01-15",
+   "closesText": "Fri 15 Jan, 4pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2FH",
+   "title": "Teacher",
+   "org": "Great Potentials Papakura Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-21",
+   "closes": "2027-01-15",
+   "closesText": "Fri 15 Jan, 4pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2Fh",
+   "title": "Head Teacher",
+   "org": "Bridge Kids",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Head teacher",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": false,
+   "listed": "2026-12-21",
+   "closes": "2027-01-16",
+   "closesText": "Sat 16 Jan, 6pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2Fg",
+   "title": "Qualified Kaiako",
+   "org": "Inglewood Community Childcare Centre Inc",
+   "regions": [
+    "Taranaki"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-21",
+   "closes": "2027-01-15",
+   "closesText": "Fri 15 Jan, 4pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ff",
+   "title": "Qualified ECE Kaiako",
+   "org": "Pukeko Manuwera Limted",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-21",
+   "closes": "2027-01-14",
+   "closesText": "Thu 14 Jan, 6pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2FE",
+   "title": "Qualified and Registered ECE Kaiako",
+   "org": "Nelson Park Kindergarten Toddler and Baby",
+   "regions": [
+    "Hawke's Bay"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-21",
+   "closes": "2027-01-28",
+   "closesText": "Thu 28 Jan, 4pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2FD",
+   "title": "Montessori Head Teacher",
+   "org": "Tawa Montessori Preschool",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Head teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-21",
+   "closes": "2027-01-15",
+   "closesText": "Fri 15 Jan, 12pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2FB",
+   "title": "Under 2's Teacher",
+   "org": "Kid Country St Johns",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-21",
+   "closes": "2026-12-29",
+   "closesText": "Tue 29 Dec, 4pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB2Em",
+   "title": "Certificated Teacher 2-5 year olds",
+   "org": "Skiwiland Coronet Peak",
+   "regions": [
+    "Otago"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-21",
+   "closes": "2027-01-31",
+   "closesText": "Sun 31 Jan, 4pm",
+   "firstSeen": "2026-12-21",
+   "removed": null
+  },
+  {
+   "id": "1HB29s",
+   "title": "Teacher",
+   "org": "Petone Beach Kindergarten",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-19",
+   "closes": "2027-01-19",
+   "closesText": "Tue 19 Jan, 11pm",
+   "firstSeen": "2026-12-19",
+   "removed": null
+  },
+  {
+   "id": "1HB29o",
+   "title": "Teacher",
+   "org": "Strathmore Park Kindergarten",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.5 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-19",
+   "closes": "2027-01-19",
+   "closesText": "Tue 19 Jan, 11pm",
+   "firstSeen": "2026-12-19",
+   "removed": null
+  },
+  {
+   "id": "1HB2ET",
+   "title": "Qualified Teacher",
+   "org": "Little Oaks Montessori",
+   "regions": [
+    "Manawatu/Whanganui"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-18",
+   "closes": "2027-01-15",
+   "closesText": "Fri 15 Jan, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2EJ",
+   "title": "Head Teacher",
+   "org": "Riverhead Montessori Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Head teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-01-12",
+   "closesText": "Tue 12 Jan, 5pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ef",
+   "title": "Centre Manager",
+   "org": "Silverstream Early Learning Centre by Busy Bees",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Centre manager",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-01-18",
+   "closesText": "Mon 18 Jan, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ee",
+   "title": "Unregistered Teacher",
+   "org": "Little Coasties by Busy Bees",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Unqualified teacher",
+   "hours": "Part-time (0.8 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-18",
+   "closes": "2027-01-18",
+   "closesText": "Mon 18 Jan, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ed",
+   "title": "ECE Registered Teacher",
+   "org": "Little Coasties by Busy Bees",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.8 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-01-18",
+   "closesText": "Mon 18 Jan, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2EC",
+   "title": "Relationship-based Manager / Assistant Manager",
+   "org": "Pīwakawaka Early Learning Centre",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-01-17",
+   "closesText": "Sun 17 Jan, 11pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ec",
+   "title": "ECE Registered Teacher",
+   "org": "House of Wonder Cambridge by Busy Bees",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-01-18",
+   "closesText": "Mon 18 Jan, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2EB",
+   "title": "Kaimahi – Silverdale, Coatesville, Red Beach, Whangaparaoa Playcentre",
+   "org": "Silverdale Playcentre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Kaimahi",
+   "hours": "Part-time (0.5 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-01-18",
+   "closesText": "Mon 18 Jan, 11:59pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2EA",
+   "title": "Kaimahi – Various Kapiti Coast Playcentres",
+   "org": "Paraparaumu Playcentre",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Kaimahi",
+   "hours": "Part-time (0.3 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-01-11",
+   "closesText": "Mon 11 Jan, 11:59pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2E8",
+   "title": "Centre Coordinator",
+   "org": "Wairaka Playcentre",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.1 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 11:59pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2E5",
+   "title": "Kaimahi",
+   "org": "Taupō Family Playcentre",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Kaimahi",
+   "hours": "Part-time (0.1 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-01-24",
+   "closesText": "Sun 24 Jan, 11:59pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2E0",
+   "title": "Kaimahi",
+   "org": "Tokoroa Playcentre",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Kaimahi",
+   "hours": "Part-time (0.1 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-01-24",
+   "closesText": "Sun 24 Jan, 11:59pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2Dz",
+   "title": "Centre Coordinator",
+   "org": "Woolston Playcentre",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.4 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-01-29",
+   "closesText": "Fri 29 Jan, 11:59pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2Dt",
+   "title": "Kaiako",
+   "org": "Gladstone Pre-School",
+   "regions": [
+    "Southland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-18",
+   "closes": "2027-01-11",
+   "closesText": "Mon 11 Jan, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2Dr",
+   "title": "Kindergarten Kaiako",
+   "org": "Central Kids Kindergartens - Rotorua East",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-18",
+   "closes": "2027-01-22",
+   "closesText": "Fri 22 Jan, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2Dq",
+   "title": "2 x Kindergarten Kaiako",
+   "org": "Central Kids Kindergartens - Fordlands",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-18",
+   "closes": "2027-01-15",
+   "closesText": "Fri 15 Jan, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2Dm",
+   "title": "Qualified and Registered Teacher – Babies Room",
+   "org": "TUITUI EDUCARE",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-18",
+   "closes": "2027-02-07",
+   "closesText": "Sun 7 Feb, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2Dk",
+   "title": "Toddler Kaiako – Qualified or Unqualified",
+   "org": "The Blue Cottage",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2Dh",
+   "title": "Qualified ECE Teacher –Infants",
+   "org": "Next Generation Birkenhead",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-18",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2De",
+   "title": "Registered and Experienced Early Childhood Teacher",
+   "org": "TUITUI EDUCARE",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-18",
+   "closes": "2027-02-07",
+   "closesText": "Sun 7 Feb, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2BV",
+   "title": "Kindergarten Kaiako",
+   "org": "Central Kids Kindergartens - Garaway",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.7 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-18",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-18",
+   "removed": null
+  },
+  {
+   "id": "1HB2DP",
+   "title": "Registered Early Childhood Teacher",
+   "org": "Rainbow Preschool",
+   "regions": [
+    "Otago"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-11",
+   "closesText": "Mon 11 Jan, 6pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2DM",
+   "title": "Centre Manager",
+   "org": "Country Kidz",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Centre manager",
+   "hours": "Part-time (0.7 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-17",
+   "closes": "2027-01-15",
+   "closesText": "Fri 15 Jan, 4pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Df",
+   "title": "Early Childhood Teacher",
+   "org": "Kindercare Learning Centres - Palmerston North",
+   "regions": [
+    "Manawatu/Whanganui"
+   ],
+   "role": "In-training teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-22",
+   "closesText": "Fri 22 Jan, 4pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2DB",
+   "title": "Team Leader – Qualified and Registered Early Childhood Kaiako",
+   "org": "Weka Pre-School Ltd",
+   "regions": [
+    "Southland"
+   ],
+   "role": "Head teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-17",
+   "closes": "2027-02-14",
+   "closesText": "Sun 14 Feb, 4pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2D9",
+   "title": "Preschool Teacher",
+   "org": "Burnham Country Montessori",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cv",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Te Rapa",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2CU",
+   "title": "Kaiako – lunch cover position",
+   "org": "Bridge Street Kindergarten",
+   "regions": [
+    "Tasman/Nelson"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.5 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-17",
+   "closesText": "Sun 17 Jan, 4pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cu",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Te Atatu",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ct",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Target Rd",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cs",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Takanini",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cr",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Swanson",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cq",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Rata Street",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cp",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Pukekohe",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Co",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Papatoetoe",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2CN",
+   "title": "Kaiako – lunch cover position",
+   "org": "Waimea Kindergarten",
+   "regions": [
+    "Tasman/Nelson"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.4 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-17",
+   "closesText": "Sun 17 Jan, 4pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cn",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Mount Wellington",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cm",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Kelston",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ck",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Horotiu",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cj",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Highland Park",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ci",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Hari Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ch",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cg",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Enderley",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cf",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Cambridge",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ce",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Boutique Centre",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cd",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Beachlands",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cc",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Alfriston",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2Cb",
+   "title": "Qualified ECE Teacher",
+   "org": "Go Bananas Childcare Airport Oaks",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-17",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 5pm",
+   "firstSeen": "2026-12-17",
+   "removed": null
+  },
+  {
+   "id": "1HB2CX",
+   "title": "Head Teacher – Over Two",
+   "org": "Greenlane Childcare Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Head teacher",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": false,
+   "listed": "2026-12-16",
+   "closes": "2027-01-15",
+   "closesText": "Fri 15 Jan, 5pm",
+   "firstSeen": "2026-12-16",
+   "removed": null
+  },
+  {
+   "id": "1HB2CS",
+   "title": "Kaiako | Faulkner Bush Kindergarten | Part Time 0.45 Lunch Cover",
+   "org": "Faulkner Bush Kindergarten",
+   "regions": [
+    "Tasman/Nelson"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.4 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-16",
+   "closes": "2027-01-17",
+   "closesText": "Sun 17 Jan, 4pm",
+   "firstSeen": "2026-12-16",
+   "removed": null
+  },
+  {
+   "id": "1HB2BX",
+   "title": "Assistant Centre Manager",
+   "org": "Barnardos Early Learning Centre Mangere",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Centre manager",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-16",
+   "closes": "2027-01-22",
+   "closesText": "Fri 22 Jan, 4pm",
+   "firstSeen": "2026-12-16",
+   "removed": null
+  },
+  {
+   "id": "1HB2BW",
+   "title": "Qualified Teacher",
+   "org": "Barnardos Early Learning Centre Clendon",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-16",
+   "closes": "2027-01-22",
+   "closesText": "Fri 22 Jan, 4pm",
+   "firstSeen": "2026-12-16",
+   "removed": null
+  },
+  {
+   "id": "1HB2BJ",
+   "title": "Early Childhood Teacher",
+   "org": "Kindercare Learning Centres - Riccarton",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.5 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-15",
+   "closes": "2027-01-22",
+   "closesText": "Fri 22 Jan, 4pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2BE",
+   "title": "Kaiako Māraurau | Teacher",
+   "org": "Central Kids Kindergartens - Tairua",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-15",
+   "closes": "2026-12-30",
+   "closesText": "Wed 30 Dec, 5pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2BB",
+   "title": "Centre Coordinator",
+   "org": "Taupō Family Playcentre",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.1 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-15",
+   "closes": "2027-01-24",
+   "closesText": "Sun 24 Jan, 11:59pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2BA",
+   "title": "Nursery Teacher",
+   "org": "Burnham Country Montessori",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.7 FTTE)",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-15",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2B6",
+   "title": "Kaimahi – Waikanae, Paraparaumu and Paekākāriki Playcentre",
+   "org": "Paraparaumu Playcentre",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Kaimahi",
+   "hours": "Part-time (0.3 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-15",
+   "closes": "2027-02-08",
+   "closesText": "Mon 8 Feb, 11:59pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2B1",
+   "title": "Qualified Kaiako",
+   "org": "The Nest Private Kindergarten @ Clive",
+   "regions": [
+    "Hawke's Bay"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-15",
+   "closes": "2027-02-14",
+   "closesText": "Sun 14 Feb, 4pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2AX",
+   "title": "Kaiako",
+   "org": "Discovery Early Learning Centre",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-15",
+   "closes": "2027-01-14",
+   "closesText": "Thu 14 Jan, 4pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ao",
+   "title": "Centre Coordinator – Mananui Playcentre",
+   "org": "Mananui Playcentre",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.1 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-15",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 11:59pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2Af",
+   "title": "Qualified Kaiako – Infants",
+   "org": "Small Sprouts Limited",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.5 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-15",
+   "closes": "2027-01-05",
+   "closesText": "Tue 5 Jan, 5pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ae",
+   "title": "Certificated Kaiako",
+   "org": "Learning Adventures Levin",
+   "regions": [
+    "Manawatu/Whanganui"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.8 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-15",
+   "closes": "2027-01-11",
+   "closesText": "Mon 11 Jan, 11:59pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2Ad",
+   "title": "Centre Manager",
+   "org": "Lollipops Bell Block",
+   "regions": [
+    "Taranaki"
+   ],
+   "role": "Centre manager",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-15",
+   "closes": "2027-01-18",
+   "closesText": "Mon 18 Jan, 11:59pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2A_",
+   "title": "Centre Manager",
+   "org": "Barnardos Early Learning Centre Clendon",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Centre manager",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-15",
+   "closes": "2027-01-29",
+   "closesText": "Fri 29 Jan, 4pm",
+   "firstSeen": "2026-12-15",
+   "removed": null
+  },
+  {
+   "id": "1HB2AH",
+   "title": "Qualified or Unqualified ECE Teacher",
+   "org": "Twizel Early Learning Centre Inc",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Qualified or Unqualified ECE Teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-14",
+   "closes": "2027-02-07",
+   "closesText": "Sun 7 Feb, 4pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB2AG",
+   "title": "Programme Facilitator",
+   "org": "Paraparaumu Playcentre",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Programme Facilitator",
+   "hours": "Part-time (0.1 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-14",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 11:59pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB2AC",
+   "title": "Centre Coordinator",
+   "org": "Opotiki Playcentre",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.2 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-14",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 11:59pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB2AA",
+   "title": "ECE Qualified Teacher",
+   "org": "KIDS CAVE",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.8 FTTE)",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-14",
+   "closes": "2027-01-24",
+   "closesText": "Sun 24 Jan, 4pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB2A9",
+   "title": "Centre Coordinator",
+   "org": "Pongakawa Playcentre",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.2 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-14",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 11:59pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB2A6",
+   "title": "Centre Coordinator",
+   "org": "Port Ohope Playcentre",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.2 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-14",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 11:59pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB29z",
+   "title": "Centre Coordinator",
+   "org": "Mamaku Playcentre",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.2 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-14",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 11:59pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB29w",
+   "title": "Centre Coordinator",
+   "org": "Hamurana Playcentre",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.2 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-14",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 11:59pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB29Q",
+   "title": "Qualified Early Childhood Teacher – 2–5 year old room",
+   "org": "Kindy Cottage Childcare",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-14",
+   "closes": "2027-01-31",
+   "closesText": "Sun 31 Jan, 4pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB29L",
+   "title": "Kaiako/Teacher at Te Maioha (under 2's)",
+   "org": "Otago University Childcare Association - Te Pā",
+   "regions": [
+    "Otago"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-14",
+   "closes": "2026-12-23",
+   "closesText": "Wed 23 Dec, 4pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB29F",
+   "title": "Qualified ECE Teacher with future leadership opportunities",
+   "org": "Little Captains Early Learning",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.7 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-14",
+   "closes": "2026-12-24",
+   "closesText": "Thu 24 Dec, 4pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB29E",
+   "title": "Over2’s Team Leader",
+   "org": "Blooming Buds Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Head teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-14",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB28v",
+   "title": "Centre Coordinator and Kaimahi",
+   "org": "Wairoa Playcentre",
+   "regions": [
+    "Hawke's Bay"
+   ],
+   "role": "Centre Coordinator & Kaimahi",
+   "hours": "Part-time (0.3 FTTE)",
+   "contract": "Fixed-term",
+   "beginner": false,
+   "listed": "2026-12-14",
+   "closes": "2027-01-11",
+   "closesText": "Mon 11 Jan, 11:59pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB28M",
+   "title": "Visiting Teacher",
+   "org": "Tiny Nation - Auckland",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Home-based visiting teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-14",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 5pm",
+   "firstSeen": "2026-12-14",
+   "removed": null
+  },
+  {
+   "id": "1HB28q",
+   "title": "Experienced ECE Teacher – 2 to 5 year olds",
+   "org": "Hannah's House ECE",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-11",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-11",
+   "removed": null
+  },
+  {
+   "id": "1HB28J",
+   "title": "Head Teacher",
+   "org": "Moera Kindergarten",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Head teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-11",
+   "closes": "2026-12-24",
+   "closesText": "Thu 24 Dec, 5pm",
+   "firstSeen": "2026-12-11",
+   "removed": null
+  },
+  {
+   "id": "1HB28H",
+   "title": "ECE Kaiako",
+   "org": "Owhiro Bay Kindergarten",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-11",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 11pm",
+   "firstSeen": "2026-12-11",
+   "removed": null
+  },
+  {
+   "id": "1HB28e",
+   "title": "2 Qualified Teachers - Over 2 and Under 2",
+   "org": "Glamorgan Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-11",
+   "closes": "2027-01-14",
+   "closesText": "Thu 14 Jan, 4pm",
+   "firstSeen": "2026-12-11",
+   "removed": null
+  },
+  {
+   "id": "1HB283",
+   "title": "Qualified ECE Teacher",
+   "org": "Kiwi Supertots Learning Centre - Papakura",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-11",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-11",
+   "removed": null
+  },
+  {
+   "id": "1HB281",
+   "title": "Qualified Teacher",
+   "org": "Bear Park Kohimarama",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.3 FTTE)",
+   "contract": "Fixed-term",
+   "beginner": false,
+   "listed": "2026-12-10",
+   "closes": "2027-01-15",
+   "closesText": "Fri 15 Jan, 4pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB27Z",
+   "title": "Kaimahi – Taihape, Mangaweka, Hunterville Playcentres",
+   "org": "Taihape Playcentre",
+   "regions": [
+    "Manawatu/Whanganui"
+   ],
+   "role": "Kaimahi",
+   "hours": "Part-time (0.2 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-10",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 11:59pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB27X",
+   "title": "Registered Teacher",
+   "org": "Jack and Jill Educare",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-10",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 11pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB27w",
+   "title": "Early Childhood Education Teacher",
+   "org": "Akoteu Faka-Kalisitiane Ko Namoa (aka Namoa Christian Preschool",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-10",
+   "closes": "2026-12-24",
+   "closesText": "Thu 24 Dec, 11:59pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB27S",
+   "title": "Qualified Teacher",
+   "org": "Sunbeams Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-10",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB27q",
+   "title": "Centre Coordinator",
+   "org": "Wilton Playcentre",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.3 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-10",
+   "closes": "2027-01-01",
+   "closesText": "Fri 1 Jan, 11:59pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB27p",
+   "title": "Kindergarten Teacher",
+   "org": "Country Kids Kindergarten",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.9 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-10",
+   "closes": "2027-01-07",
+   "closesText": "Thu 7 Jan, 4pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB27m",
+   "title": "Registered ECE Kaiako",
+   "org": "Kilbirnie Early Learners",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.8 FTTE)",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-10",
+   "closes": "2027-02-05",
+   "closesText": "Fri 5 Feb, 5pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB27k",
+   "title": "Qualified and Registered ECE Teacher",
+   "org": "KidsCo Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-10",
+   "closes": "2026-12-23",
+   "closesText": "Wed 23 Dec, 5pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB27j",
+   "title": "Registered Teacher – Preschool",
+   "org": "Good Beginnings Educare Centre",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-10",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 10pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB27H",
+   "title": "Qualified Teacher – ECE",
+   "org": "Barnardos Hornby Pasifika Early Learning Centre",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-10",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB27h",
+   "title": "Centre Coordinator – Mangaweka and Hunterville Playcentres",
+   "org": "Mangaweka Playcentre",
+   "regions": [
+    "Manawatu/Whanganui"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.2 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-10",
+   "closes": "2027-01-11",
+   "closesText": "Mon 11 Jan, 11:59pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB279",
+   "title": "Centre Coordinator",
+   "org": "Totara Park Playcentre",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.3 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-10",
+   "closes": "2027-01-11",
+   "closesText": "Mon 11 Jan, 11:59pm",
+   "firstSeen": "2026-12-10",
+   "removed": null
+  },
+  {
+   "id": "1HB270",
+   "title": "ECE Centre Manager",
+   "org": "Waiapu Kids St Mary's Family Centre",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Centre manager",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-09",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 3pm",
+   "firstSeen": "2026-12-09",
+   "removed": null
+  },
+  {
+   "id": "1HB26V",
+   "title": "ECE Registered Teacher",
+   "org": "Busy Bees Church Street",
+   "regions": [
+    "Manawatu/Whanganui"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": false,
+   "listed": "2026-12-09",
+   "closes": "2027-01-09",
+   "closesText": "Sat 9 Jan, 4pm",
+   "firstSeen": "2026-12-09",
+   "removed": null
+  },
+  {
+   "id": "1HB26Q",
+   "title": "Infant and Toddler Teacher",
+   "org": "Small Steps ECE Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-09",
+   "closes": "2026-12-23",
+   "closesText": "Wed 23 Dec, 4pm",
+   "firstSeen": "2026-12-09",
+   "removed": null
+  },
+  {
+   "id": "1HB26n",
+   "title": "Unqualified Pre-School Teacher (Tiny Kereru)",
+   "org": "Tiny Voices Wellington",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Unqualified teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-09",
+   "closes": "2027-01-30",
+   "closesText": "Sat 30 Jan, 5pm",
+   "firstSeen": "2026-12-09",
+   "removed": null
+  },
+  {
+   "id": "1HB26h",
+   "title": "ECE Qualified and Fully Registered Teacher",
+   "org": "Amber Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-09",
+   "closes": "2027-02-26",
+   "closesText": "Fri 26 Feb, 5pm",
+   "firstSeen": "2026-12-09",
+   "removed": null
+  },
+  {
+   "id": "1HB26F",
+   "title": "ECE Registered Teacher / Team Leader",
+   "org": "Busy Bees Cambridge",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-09",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-09",
+   "removed": null
+  },
+  {
+   "id": "1HB26E",
+   "title": "ECE Registered Teacher",
+   "org": "Busy Bees Morrinsville",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-08",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-08",
+   "removed": null
+  },
+  {
+   "id": "1HB25U",
+   "title": "Certificated Kaiako",
+   "org": "The Village Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-08",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-12-08",
+   "removed": null
+  },
+  {
+   "id": "1HB25R",
+   "title": "Visiting Teacher",
+   "org": "Nurtured At Home - Taranaki 3",
+   "regions": [
+    "Taranaki"
+   ],
+   "role": "Home-based visiting teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-08",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-08",
+   "removed": null
+  },
+  {
+   "id": "1HB25Q",
+   "title": "Qualified ECE Kaiako",
+   "org": "Tots Love Country",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.8 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-08",
+   "closes": "2027-01-17",
+   "closesText": "Sun 17 Jan, 4pm",
+   "firstSeen": "2026-12-08",
+   "removed": null
+  },
+  {
+   "id": "1HB25o",
+   "title": "Teacher",
+   "org": "Glen Warren Kindergarten",
+   "regions": [
+    "Otago"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.8 FTTE)",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-08",
+   "closes": "2027-01-29",
+   "closesText": "Fri 29 Jan, 5pm",
+   "firstSeen": "2026-12-08",
+   "removed": null
+  },
+  {
+   "id": "1HB25N",
+   "title": "ECE Registered Teacher/Team Leader",
+   "org": "Busy Bees Dinsdale",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-08",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-08",
+   "removed": null
+  },
+  {
+   "id": "1HB25M",
+   "title": "Qualified Teacher",
+   "org": "Kiwi Supertots Learning Centre Royal Oak",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": false,
+   "listed": "2026-12-08",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-12-08",
+   "removed": null
+  },
+  {
+   "id": "1HB25L",
+   "title": "Unqualified ECE Teacher - Reliever",
+   "org": "Kiwi Supertots Learning Centre, Botany",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Unqualified teacher",
+   "hours": "Part-time (0.7 FTTE)",
+   "contract": "Long-term relieving (LTR)",
+   "beginner": false,
+   "listed": "2026-12-08",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-12-08",
+   "removed": null
+  },
+  {
+   "id": "1HB25E",
+   "title": "ECE Experienced Qualified Teacher",
+   "org": "Mini Miracles Educare Western Heights",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-08",
+   "closes": "2027-02-04",
+   "closesText": "Thu 4 Feb, 4pm",
+   "firstSeen": "2026-12-08",
+   "removed": null
+  },
+  {
+   "id": "1HB24R",
+   "title": "Teacher in Training",
+   "org": "Kidlywinks Childcare Centre",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "In-training teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-07",
+   "closes": "2027-01-31",
+   "closesText": "Sun 31 Jan, 4pm",
+   "firstSeen": "2026-12-07",
+   "removed": null
+  },
+  {
+   "id": "1HB24q",
+   "title": "Qualified ECE Teachers (3 roles)",
+   "org": "Go Bananas Childcare Alfriston",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-07",
+   "closes": "2026-12-26",
+   "closesText": "Sat 26 Dec, 5pm",
+   "firstSeen": "2026-12-07",
+   "removed": null
+  },
+  {
+   "id": "1HB24p",
+   "title": "Qualified ECE Teachers (3 roles)",
+   "org": "Go Bananas Childcare Kelston",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-07",
+   "closes": "2026-12-26",
+   "closesText": "Sat 26 Dec, 5pm",
+   "firstSeen": "2026-12-07",
+   "removed": null
+  },
+  {
+   "id": "1HB24o",
+   "title": "Qualified ECE Teachers (3 roles)",
+   "org": "Go Bananas Childcare Highland Park",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-07",
+   "closes": "2026-12-26",
+   "closesText": "Sat 26 Dec, 5pm",
+   "firstSeen": "2026-12-07",
+   "removed": null
+  },
+  {
+   "id": "1HB24n",
+   "title": "Qualified ECE Teachers (3 roles)",
+   "org": "Go Bananas Childcare Pukekohe",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-07",
+   "closes": "2026-12-26",
+   "closesText": "Sat 26 Dec, 5pm",
+   "firstSeen": "2026-12-07",
+   "removed": null
+  },
+  {
+   "id": "1HB24m",
+   "title": "Qualified ECE Teachers (3 roles)",
+   "org": "Go Bananas Childcare Te Rapa",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-07",
+   "closes": "2026-12-26",
+   "closesText": "Sat 26 Dec, 5pm",
+   "firstSeen": "2026-12-07",
+   "removed": null
+  },
+  {
+   "id": "1HB24L",
+   "title": "Toddler or Preschool Kaiako",
+   "org": "New Shoots Children's Centre - Rotokauri",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-07",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-07",
+   "removed": null
+  },
+  {
+   "id": "1HB24j",
+   "title": "Centre Manager",
+   "org": "Fern Garden Preschool & Childcare Centre",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Centre manager",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-07",
+   "closes": "2027-01-22",
+   "closesText": "Fri 22 Jan, 4pm",
+   "firstSeen": "2026-12-07",
+   "removed": null
+  },
+  {
+   "id": "1HB24i",
+   "title": "ECE Team Leader",
+   "org": "Nature's Point Childcare",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-07",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-12-07",
+   "removed": null
+  },
+  {
+   "id": "1HB1uD",
+   "title": "Qualified ECE Teachers (3 roles)",
+   "org": "Go Bananas Childcare Horotiu",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-07",
+   "closes": "2026-12-26",
+   "closesText": "Sat 26 Dec, 5pm",
+   "firstSeen": "2026-12-07",
+   "removed": null
+  },
+  {
+   "id": "1HB23H",
+   "title": "Qualified Early Childhood Teacher",
+   "org": "Barnardos Early Learning Centre Oamaru",
+   "regions": [
+    "Otago"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-04",
+   "closes": "2027-01-11",
+   "closesText": "Mon 11 Jan, 4pm",
+   "firstSeen": "2026-12-04",
+   "removed": null
+  },
+  {
+   "id": "1HB23E",
+   "title": "Qualified and Registered ECE Kaiako",
+   "org": "Nature Kids",
+   "regions": [
+    "Hawke's Bay"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-04",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 4pm",
+   "firstSeen": "2026-12-04",
+   "removed": null
+  },
+  {
+   "id": "1HB23B",
+   "title": "Centre Coordinator",
+   "org": "Korokoro Playcentre",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.2 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-04",
+   "closes": "2026-12-24",
+   "closesText": "Thu 24 Dec, 11:59pm",
+   "firstSeen": "2026-12-04",
+   "removed": null
+  },
+  {
+   "id": "1HB239",
+   "title": "Qualified ECE Teacher",
+   "org": "The Rabbit Patch Preschool",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-04",
+   "closes": "2027-01-30",
+   "closesText": "Sat 30 Jan, 4pm",
+   "firstSeen": "2026-12-04",
+   "removed": null
+  },
+  {
+   "id": "1HB231",
+   "title": "Kindergarten Teacher",
+   "org": "Rakakao Kindergarten",
+   "regions": [
+    "Gisborne"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-04",
+   "closes": "2027-01-13",
+   "closesText": "Wed 13 Jan, 12pm",
+   "firstSeen": "2026-12-04",
+   "removed": null
+  },
+  {
+   "id": "1HB22T",
+   "title": "3 Qualified ECE Teachers",
+   "org": "Go Bananas Childcare Beachlands",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-04",
+   "closes": "2026-12-26",
+   "closesText": "Sat 26 Dec, 4pm",
+   "firstSeen": "2026-12-04",
+   "removed": null
+  },
+  {
+   "id": "1HB22S",
+   "title": "Centre Coordinator",
+   "org": "Titahi Bay Playcentre",
+   "regions": [
+    "Wellington"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.2 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-04",
+   "closes": "2027-01-20",
+   "closesText": "Wed 20 Jan, 11:59pm",
+   "firstSeen": "2026-12-04",
+   "removed": null
+  },
+  {
+   "id": "1HB1zq",
+   "title": "Centre Coordinator",
+   "org": "Methven Playcentre",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.3 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-04",
+   "closes": "2026-12-25",
+   "closesText": "Fri 25 Dec, 11:59pm",
+   "firstSeen": "2026-12-04",
+   "removed": null
+  },
+  {
+   "id": "1HB21H",
+   "title": "ECE Qualified and Registered Teacher",
+   "org": "Cherry Grove Childcare and Family Centre",
+   "regions": [
+    "Hawke's Bay"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-03",
+   "closes": "2027-01-31",
+   "closesText": "Sun 31 Jan, 4pm",
+   "firstSeen": "2026-12-03",
+   "removed": null
+  },
+  {
+   "id": "1HB217",
+   "title": "Unqualified Teacher ECE",
+   "org": "Biggles Early Learning Limited",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Unqualified teacher",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-03",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-12-03",
+   "removed": null
+  },
+  {
+   "id": "1HB20z",
+   "title": "Certificated Nursery Kaiako",
+   "org": "Farmhouse Preschool and Nursery",
+   "regions": [
+    "Manawatu/Whanganui"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-03",
+   "closes": "2027-01-29",
+   "closesText": "Fri 29 Jan, 4pm",
+   "firstSeen": "2026-12-03",
+   "removed": null
+  },
+  {
+   "id": "1HB20w",
+   "title": "Certificated Preschool Kaiako",
+   "org": "Farmhouse Preschool and Nursery",
+   "regions": [
+    "Manawatu/Whanganui"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-03",
+   "closes": "2027-01-29",
+   "closesText": "Fri 29 Jan, 4pm",
+   "firstSeen": "2026-12-03",
+   "removed": null
+  },
+  {
+   "id": "1HB1mC",
+   "title": "Qualified ECE Kaiako",
+   "org": "Strawberry Garden Childcare",
+   "regions": [
+    "Hawke's Bay"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.8 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-03",
+   "closes": "2027-01-31",
+   "closesText": "Sun 31 Jan, 4pm",
+   "firstSeen": "2026-12-03",
+   "removed": null
+  },
+  {
+   "id": "1HB20W",
+   "title": "ITE Programme Evaluation Panel Members",
+   "org": "Teaching Council of Aotearoa New Zealand",
+   "regions": [
+    "Northland",
+    "Auckland",
+    "Waikato",
+    "Bay of Plenty",
+    "Gisborne",
+    "Hawke's Bay",
+    "Taranaki",
+    "Manawatu/Whanganui",
+    "Wellington",
+    "Tasman/Nelson",
+    "Marlborough",
+    "West Coast",
+    "Canterbury",
+    "Otago",
+    "Southland"
+   ],
+   "role": "Initial Teacher Education Programme Evaluation Panel Members",
+   "hours": "Part-time (0.1 FTTE)",
+   "contract": "Contract",
+   "beginner": false,
+   "listed": "2026-12-02",
+   "closes": "2027-01-10",
+   "closesText": "Sun 10 Jan, 11:59pm",
+   "firstSeen": "2026-12-02",
+   "removed": null
+  },
+  {
+   "id": "1HB208",
+   "title": "Centre Coordinator",
+   "org": "Queenstown Playcentre",
+   "regions": [
+    "Otago"
+   ],
+   "role": "Centre Coordinator",
+   "hours": "Part-time (0.6 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-02",
+   "closes": "2027-03-01",
+   "closesText": "Mon 1 Mar, 11:59pm",
+   "firstSeen": "2026-12-02",
+   "removed": null
+  },
+  {
+   "id": "1HB1zr",
+   "title": "ECE Kaiako – K1",
+   "org": "Onerahi Free Kindergarten",
+   "regions": [
+    "Northland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.5 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-02",
+   "closes": "2027-01-12",
+   "closesText": "Tue 12 Jan, 2pm",
+   "firstSeen": "2026-12-02",
+   "removed": null
+  },
+  {
+   "id": "1HB1zM",
+   "title": "Centre Manager (Certificated)",
+   "org": "Little Wonders Cromwell",
+   "regions": [
+    "Otago"
+   ],
+   "role": "Centre manager",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-02",
+   "closes": "2026-12-29",
+   "closesText": "Tue 29 Dec, 11:59pm",
+   "firstSeen": "2026-12-02",
+   "removed": null
+  },
+  {
+   "id": "1HB1xr",
+   "title": "Qualified Kaiako 3-5 year old room",
+   "org": "Grow Active Essex Street",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-12-01",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-12-01",
+   "removed": null
+  },
+  {
+   "id": "1HB1xn",
+   "title": "ECE Head Teacher",
+   "org": "Bright Kidz Childcare",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Head teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-12-01",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
+   "firstSeen": "2026-12-01",
+   "removed": null
+  },
+  {
+   "id": "1HB1x3",
+   "title": "ECE Unregistered Teacher",
+   "org": "Busy Bees Stoke",
+   "regions": [
+    "Tasman/Nelson"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.8 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-30",
+   "closes": "2026-12-30",
+   "closesText": "Wed 30 Dec, 4pm",
+   "firstSeen": "2026-11-30",
+   "removed": null
+  },
+  {
+   "id": "1HB1wS",
+   "title": "Qualified Kaiako",
+   "org": "Brilliant Minds Early Childhood Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-11-30",
+   "closes": "2027-01-09",
+   "closesText": "Sat 9 Jan, 5pm",
+   "firstSeen": "2026-11-30",
+   "removed": null
+  },
+  {
+   "id": "1HB1uz",
+   "title": "Head Teacher",
+   "org": "Vintage Kids - Point Chevalier",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Head teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-11-27",
+   "closes": "2026-12-23",
+   "closesText": "Wed 23 Dec, 4pm",
+   "firstSeen": "2026-11-27",
+   "removed": null
+  },
+  {
+   "id": "1HB1uW",
+   "title": "Infant and Toddler Kaiako",
+   "org": "The Learning Centre Ltd",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-27",
+   "closes": "2026-12-24",
+   "closesText": "Thu 24 Dec, 4pm",
+   "firstSeen": "2026-11-27",
+   "removed": null
+  },
+  {
+   "id": "1HB1ur",
+   "title": "Kaiako (Certificated)",
+   "org": "Learning Adventures Flaxmere",
+   "regions": [
+    "Hawke's Bay"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-11-27",
+   "closes": "2026-12-25",
+   "closesText": "Fri 25 Dec, 11:59pm",
+   "firstSeen": "2026-11-27",
+   "removed": null
+  },
+  {
+   "id": "1HB1uk",
+   "title": "Qualified and Registered ECE Kaiako – Preschool",
+   "org": "Grasshoppers Early Learning Centre Ltd",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-27",
+   "closes": "2027-01-22",
+   "closesText": "Fri 22 Jan, 4pm",
+   "firstSeen": "2026-11-27",
+   "removed": null
+  },
+  {
+   "id": "1HB1tw",
+   "title": "Qualified ECE Teacher",
+   "org": "Genius Kids Early Childhood Educational Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-11-27",
+   "closes": "2027-01-18",
+   "closesText": "Mon 18 Jan, 6pm",
+   "firstSeen": "2026-11-27",
+   "removed": null
+  },
+  {
+   "id": "1HB1tW",
+   "title": "Kaiako",
+   "org": "Learning Curves Montessori Nursery Ltd",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Kaiako",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-26",
+   "closes": "2027-01-31",
+   "closesText": "Sun 31 Jan, 4pm",
+   "firstSeen": "2026-11-26",
+   "removed": null
+  },
+  {
+   "id": "1HB1tT",
+   "title": "Kaiako (0-18 month olds room)",
+   "org": "Learning Curves Montessori Lincoln",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-26",
+   "closes": "2027-01-31",
+   "closesText": "Sun 31 Jan, 4pm",
+   "firstSeen": "2026-11-26",
+   "removed": null
+  },
+  {
+   "id": "1HB1t_",
+   "title": "Teacher in Training – ECE",
+   "org": "Barnardos Hornby Pasifika Early Learning Centre",
+   "regions": [
+    "Canterbury"
+   ],
+   "role": "In-training teacher",
+   "hours": "Part-time (0.6 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-26",
+   "closes": "2026-12-24",
+   "closesText": "Thu 24 Dec, 4pm",
+   "firstSeen": "2026-11-26",
+   "removed": null
+  },
+  {
+   "id": "1HB1rj",
+   "title": "Qualified and Registered Kaiako",
+   "org": "Welly Explorers",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-11-25",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-11-25",
+   "removed": null
+  },
+  {
+   "id": "1HB1qX",
+   "title": "Early Learning Centre Manager",
+   "org": "Barnardos Early Learning Centre Cromwell",
+   "regions": [
+    "Otago"
+   ],
+   "role": "Centre manager",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-11-25",
+   "closes": "2026-12-23",
+   "closesText": "Wed 23 Dec, 4pm",
+   "firstSeen": "2026-11-25",
+   "removed": null
+  },
+  {
+   "id": "1HB1r6",
+   "title": "Qualified ECE Teacher",
+   "org": "The Rose Centre Community Pre-School",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.5 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-24",
+   "closes": "2027-01-15",
+   "closesText": "Fri 15 Jan, 3pm",
+   "firstSeen": "2026-11-24",
+   "removed": null
+  },
+  {
+   "id": "1HB1oW",
+   "title": "Newly Qualified ECE Teacher",
+   "org": "Moko Club Ngāruawāhia",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.6 FTTE)",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-11-23",
+   "closes": "2026-12-24",
+   "closesText": "Thu 24 Dec, 3pm",
+   "firstSeen": "2026-11-23",
+   "removed": null
+  },
+  {
+   "id": "1HB1oF",
+   "title": "ECE Qualified Teaching Position",
+   "org": "Moko Club Ngāruawāhia",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Part-time (0.6 FTTE)",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-23",
+   "closes": "2026-12-24",
+   "closesText": "Thu 24 Dec, 3pm",
+   "firstSeen": "2026-11-23",
+   "removed": null
+  },
+  {
+   "id": "1HB1nW",
+   "title": "Centre Leader",
+   "org": "Blooming Buds Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Centre Leader",
+   "hours": "Full-time",
+   "contract": "Contract",
+   "beginner": false,
+   "listed": "2026-11-23",
+   "closes": "2027-01-28",
+   "closesText": "Thu 28 Jan, 4pm",
+   "firstSeen": "2026-11-23",
+   "removed": null
+  },
+  {
+   "id": "1HB1mH",
+   "title": "Caring, Experienced, Registered Infant Teacher",
+   "org": "A Child's Place Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-20",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-11-20",
+   "removed": null
+  },
+  {
+   "id": "1HB1kF",
+   "title": "Unregistered Teacher",
+   "org": "Little Learners on Nineteenth",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": "Unqualified teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-19",
+   "closes": "2027-01-09",
+   "closesText": "Sat 9 Jan, 4pm",
+   "firstSeen": "2026-11-19",
+   "removed": null
+  },
+  {
+   "id": "1HB1h6",
+   "title": "Qualified and Experienced ECE Teacher",
+   "org": "Little Nest Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-11-18",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 4pm",
+   "firstSeen": "2026-11-18",
+   "removed": null
+  },
+  {
+   "id": "1HB1cP",
+   "title": "2 Teachers",
+   "org": "Aspirations Early Learning Centre Orewa",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-16",
+   "closes": "2027-01-05",
+   "closesText": "Tue 5 Jan, 4pm",
+   "firstSeen": "2026-11-16",
+   "removed": null
+  },
+  {
+   "id": "1HB1Xn",
+   "title": "Beginning Teacher/Teacher in Training",
+   "org": "The DEN: Discover Education in Nature",
+   "regions": [
+    "Hawke's Bay"
+   ],
+   "role": "In-training teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-10",
+   "closes": "2026-12-25",
+   "closesText": "Fri 25 Dec, 4pm",
+   "firstSeen": "2026-11-10",
+   "removed": null
+  },
+  {
+   "id": "1HB1S4",
+   "title": "Qualified Teacher",
+   "org": "Second Home Early Learning",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-06",
+   "closes": "2027-01-30",
+   "closesText": "Sat 30 Jan, 4pm",
+   "firstSeen": "2026-11-06",
+   "removed": null
+  },
+  {
+   "id": "1HB1QT",
+   "title": "Qualified ECE Teacher",
+   "org": "Active Discoverers Educare",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-05",
+   "closes": "2027-01-03",
+   "closesText": "Sun 3 Jan, 8pm",
+   "firstSeen": "2026-11-05",
+   "removed": null
+  },
+  {
+   "id": "1HB1Pk",
+   "title": "Unregistered Preschool Teacher",
+   "org": "Tiny Voices Herne Bay",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Unqualified teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-04",
+   "closes": "2027-01-11",
+   "closesText": "Mon 11 Jan, 4pm",
+   "firstSeen": "2026-11-04",
+   "removed": null
+  },
+  {
+   "id": "1HB1Jb",
+   "title": "ECE Teachers – Qualified and Experienced Unqualified Teachers Welcome",
+   "org": "Riverglow Early Learning Centre",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-03",
+   "closes": "2027-01-03",
+   "closesText": "Sun 3 Jan, 6pm",
+   "firstSeen": "2026-11-03",
+   "removed": null
+  },
+  {
+   "id": "1HB1GB",
+   "title": "Early Childhood Kaiako",
+   "org": "Whanganui Central Baptist Kindergarten (CBK)",
+   "regions": [
+    "Manawatu/Whanganui"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-11-02",
+   "closes": "2027-01-30",
+   "closesText": "Sat 30 Jan, 5pm",
+   "firstSeen": "2026-11-02",
+   "removed": null
+  },
+  {
+   "id": "1HAukV",
+   "title": "Centre Coordinator – Atiamuri & Ngakuru Playcentre",
+   "org": "Atiamuri Playcentre",
+   "regions": [
+    "Bay of Plenty"
+   ],
+   "role": null,
+   "hours": "Part-time (0.4 FTTE)",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-10-19",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 11.59pm",
+   "firstSeen": "2026-10-19",
+   "removed": null
+  },
+  {
+   "id": "1HAuf1",
+   "title": "Registered ECE/Primary Teacher",
+   "org": "Tiny Voices Herne Bay",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-10-15",
+   "closes": "2027-01-17",
+   "closesText": "Sun 17 Jan, 11:59pm",
+   "firstSeen": "2026-10-15",
+   "removed": null
+  },
+  {
+   "id": "1HAuYj",
+   "title": "ECE Qualified Teacher",
+   "org": "Kids' Kampus (2000) Ltd",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-10-12",
+   "closes": "2027-01-17",
+   "closesText": "Sun 17 Jan, 11:59pm",
+   "firstSeen": "2026-10-12",
+   "removed": null
+  },
+  {
+   "id": "1HAuWw",
+   "title": "ECE Kaiako Opportunity",
+   "org": "Mokopuna Early C E and Care Centre",
+   "regions": [
+    "Northland"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-10-09",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 5pm",
+   "firstSeen": "2026-10-09",
+   "removed": null
+  },
+  {
+   "id": "1HAuWv",
+   "title": "ECE Kaiako and Leadership Opportunity",
+   "org": "Mokopuna Early C E and Care Centre",
+   "regions": [
+    "Northland"
+   ],
+   "role": "Head teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": false,
+   "listed": "2026-10-09",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 5pm",
+   "firstSeen": "2026-10-09",
+   "removed": null
+  },
+  {
+   "id": "1HAuWi",
+   "title": "ECE Qualified and Certificated Teacher",
+   "org": "Little Kiwi's Corner",
+   "regions": [
+    "Waikato"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-10-09",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 5pm",
+   "firstSeen": "2026-10-09",
+   "removed": null
+  },
+  {
+   "id": "1HAuTL",
+   "title": "Kind-hearted Kaiako",
+   "org": "Omaka Early Learning Centre",
+   "regions": [
+    "Marlborough"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Permanent",
+   "beginner": true,
+   "listed": "2026-10-05",
+   "closes": "2026-12-31",
+   "closesText": "Thu 31 Dec, 11:59pm",
+   "firstSeen": "2026-10-05",
+   "removed": null
+  }
+ ]
+}

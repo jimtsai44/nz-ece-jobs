@@ -1,0 +1,10 @@
+{
+  "name": "nz-ece-jobs",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "test": "node --test"
+  }
+}

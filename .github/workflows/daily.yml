@@ -1,0 +1,56 @@
+name: Daily vacancies
+
+on:
+  schedule:
+    # GitHub schedules in UTC. Noon in New Zealand is 23:00 UTC in summer and
+    # 00:00 UTC in winter; the script skips runs that are early or already done,
+    # so the extra runs only act as retries.
+    - cron: '3 23 * * *'
+    - cron: '3 0 * * *'
+    - cron: '3 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test
+      - id: collect
+        if: github.event_name != 'push'
+        run: node scripts/collect.mjs ${{ github.event_name == 'schedule' && '--if-due' || '' }}
+      # A failed collection is still saved and deployed so the page can say so.
+      - name: Save data
+        if: always() && steps.collect.outputs.ran == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/data
+          git diff --cached --quiet || git commit -m "Update vacancies"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        if: always() && (steps.collect.outputs.ran == 'true' || github.event_name == 'push')
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        if: always() && (steps.collect.outputs.ran == 'true' || github.event_name == 'push')
