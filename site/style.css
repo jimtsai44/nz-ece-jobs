@@ -47,6 +47,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .facts { color: var(--muted); font-size: .9rem; }
 .dates { text-align: right; font-size: .9rem; white-space: nowrap; }
 .dates .urgent { color: var(--new); font-weight: 700; }
+.employer { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 6px; color: var(--muted); font-size: .9rem; }
+.employer a { padding: 4px 0; }
+.tag { padding: 1px 8px; border: 1px solid #a9b9b8; border-radius: 4px; background: #fff; color: var(--ink); }
+.tag.accredited { background: #1c6b3a; border-color: #1c6b3a; color: #fff; }
+.tag.stale { background: #fff3d6; border-color: #d9a63a; }
+.help { margin-top: 14px; color: var(--muted); font-size: .9rem; }
+.help summary { width: fit-content; padding: 4px 0; color: var(--brand); cursor: pointer; }
 .empty { padding: 28px 0; color: var(--muted); }
 footer { padding: 32px 0; color: var(--muted); font-size: .9rem; }
 @media (max-width: 800px) {
