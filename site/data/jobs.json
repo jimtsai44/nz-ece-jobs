@@ -1,9 +1,9 @@
 {
  "meta": {
   "started": "2026-12-23",
-  "lastAttempt": "2026-12-22T23:41:49.835Z",
-  "lastSuccess": "2026-12-22T23:41:49.835Z",
-  "latestDate": "2026-12-23",
+  "lastAttempt": "2026-12-24T03:03:34.745Z",
+  "lastSuccess": "2026-12-24T03:03:34.745Z",
+  "latestDate": "2026-12-24",
   "error": null
  },
  "history": [
@@ -12,9 +12,49 @@
    "open": 202,
    "added": 5,
    "removed": 0
+  },
+  {
+   "date": "2026-12-24",
+   "open": 195,
+   "added": 2,
+   "removed": 9
   }
  ],
  "jobs": [
+  {
+   "id": "1HB2HW",
+   "title": "ECE Registered Teacher",
+   "org": "Busy Bees Pahiatua",
+   "regions": [
+    "Manawatu/Whanganui"
+   ],
+   "role": "Certificated teacher",
+   "hours": "Full-time",
+   "contract": "Contract",
+   "beginner": false,
+   "listed": "2026-12-23",
+   "closes": "2027-01-23",
+   "closesText": "Sat 23 Jan, 4pm",
+   "firstSeen": "2026-12-24",
+   "removed": null
+  },
+  {
+   "id": "1HB2HS",
+   "title": "Unqualified Teacher - West Auckland",
+   "org": "Happy Kids Preschool",
+   "regions": [
+    "Auckland"
+   ],
+   "role": "Unqualified teacher",
+   "hours": "Full-time",
+   "contract": "Fixed-term",
+   "beginner": true,
+   "listed": "2026-12-23",
+   "closes": "2027-01-11",
+   "closesText": "Mon 11 Jan, 5pm",
+   "firstSeen": "2026-12-24",
+   "removed": null
+  },
   {
    "id": "1HB2HE",
    "title": "Kindergarten Kaiako",
@@ -27,8 +67,8 @@
    "contract": "Fixed-term",
    "beginner": true,
    "listed": "2026-12-23",
-   "closes": "2027-01-22",
-   "closesText": "Fri 22 Jan, 4pm",
+   "closes": "2027-01-08",
+   "closesText": "Fri 8 Jan, 4pm",
    "firstSeen": "2026-12-23",
    "removed": null
   },
@@ -1764,7 +1804,7 @@
    "closes": "2026-12-23",
    "closesText": "Wed 23 Dec, 4pm",
    "firstSeen": "2026-12-14",
-   "removed": null
+   "removed": "2026-12-24"
   },
   {
    "id": "1HB29F",
@@ -1778,8 +1818,8 @@
    "contract": "Permanent",
    "beginner": false,
    "listed": "2026-12-14",
-   "closes": "2026-12-24",
-   "closesText": "Thu 24 Dec, 4pm",
+   "closes": "2027-01-04",
+   "closesText": "Mon 4 Jan, 4pm",
    "firstSeen": "2026-12-14",
    "removed": null
   },
@@ -2070,7 +2110,7 @@
    "closes": "2026-12-23",
    "closesText": "Wed 23 Dec, 5pm",
    "firstSeen": "2026-12-10",
-   "removed": null
+   "removed": "2026-12-24"
   },
   {
    "id": "1HB27j",
@@ -2189,7 +2229,7 @@
    "closes": "2026-12-23",
    "closesText": "Wed 23 Dec, 4pm",
    "firstSeen": "2026-12-09",
-   "removed": null
+   "removed": "2026-12-24"
   },
   {
    "id": "1HB26n",
@@ -2951,7 +2991,7 @@
    "closes": "2026-12-23",
    "closesText": "Wed 23 Dec, 4pm",
    "firstSeen": "2026-11-27",
-   "removed": null
+   "removed": "2026-12-24"
   },
   {
    "id": "1HB1uW",
@@ -2968,7 +3008,7 @@
    "closes": "2026-12-24",
    "closesText": "Thu 24 Dec, 4pm",
    "firstSeen": "2026-11-27",
-   "removed": null
+   "removed": "2026-12-24"
   },
   {
    "id": "1HB1ur",
@@ -3070,7 +3110,7 @@
    "closes": "2026-12-24",
    "closesText": "Thu 24 Dec, 4pm",
    "firstSeen": "2026-11-26",
-   "removed": null
+   "removed": "2026-12-24"
   },
   {
    "id": "1HB1rj",
@@ -3104,7 +3144,7 @@
    "closes": "2026-12-23",
    "closesText": "Wed 23 Dec, 4pm",
    "firstSeen": "2026-11-25",
-   "removed": null
+   "removed": "2026-12-24"
   },
   {
    "id": "1HB1r6",
@@ -3138,7 +3178,7 @@
    "closes": "2026-12-24",
    "closesText": "Thu 24 Dec, 3pm",
    "firstSeen": "2026-11-23",
-   "removed": null
+   "removed": "2026-12-24"
   },
   {
    "id": "1HB1oF",
@@ -3155,7 +3195,7 @@
    "closes": "2026-12-24",
    "closesText": "Thu 24 Dec, 3pm",
    "firstSeen": "2026-11-23",
-   "removed": null
+   "removed": "2026-12-24"
   },
   {
    "id": "1HB1nW",
