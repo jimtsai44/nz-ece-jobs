@@ -1,7 +1,7 @@
 {
  "meta": {
   "started": "2026-12-23",
-  "lastAttempt": "2026-12-25T04:32:56.941Z",
+  "lastAttempt": "2026-12-25T07:23:05.104Z",
   "lastSuccess": "2026-12-24T03:03:34.745Z",
   "latestDate": "2026-12-24",
   "error": "Gazette returned HTTP 403 on page 1"
